@@ -90,7 +90,9 @@
 部分朋友需要为电脑配置全局代理，且使用场景较为多样，这时可以使用 v2rayN。由于市面上购买的许多 Socks5 代理 IP 无法在中国大陆直接访问，您需要先准备好自己的梯子节点，再通过 v2rayN 配置双层代理，将 Socks5 代理流量经梯子节点转发出去。
 
 这边为小伙伴们推荐一下v2的下载链接以及梯子节点
+
 v2下载地址：https://github.com/2dust/v2rayN/releases
+
 云梯：https://my.ytjscloud.com/auth/login
 
 <a id="sec2-1"></a>
