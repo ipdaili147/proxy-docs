@@ -249,7 +249,7 @@ v2下载地址：https://github.com/2dust/v2rayN/releases
 
 ![图3-8](./img/3-8.png)
 
-注：小火箭连通性测试显示超时，是因为小火箭连通性检测是以ping来判断延迟的，市面上售卖的代理ip部分是禁ping的，所以可以打开“https://www.todetect.cn”检测代理ip的连通性、IP位置是否发生变化
+注：小火箭连通性测试显示超时，是因为小火箭连通性检测是以ping来判断延迟的，市面上售卖的代理ip部分是禁ping的，所以可以打开 “https://www.todetect.cn” 检测代理ip的连通性、IP位置是否发生变化
 
 ---
 
@@ -260,6 +260,7 @@ v2下载地址：https://github.com/2dust/v2rayN/releases
 部分安卓设备的伙伴要为设备配置全局代理，且使用场景较为多样，这时可以使用NekoBox。由于市面上购买的许多 Socks5 代理 IP 无法在中国大陆直接访问，您需要先准备好自己的梯子节点，再通过NekoBox配置双层代理，将 Socks5 代理流量经梯子节点转发出去。
 
 安卓手机链接ip工具：NekoBox
+
 NekoBox下载地址：https://github.com/Matsuridayo/NekoBoxForAndroid/releases
 
 <a id="sec4-1"></a>
