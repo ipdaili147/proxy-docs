@@ -3,8 +3,52 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>代理配置操作文档</title>
+<title>配置操作文档</title>
 <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<style>
+  :root {
+    --primary: #2563eb;
+  }
+  .card-wrap {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+    margin: 24px 0;
+  }
+  .card-item {
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    transition: 0.2s;
+  }
+  .card-item:hover {
+    border-color: var(--primary);
+    background: #eff6ff;
+  }
+  .card-item a {
+    font-size: 16px;
+    font-weight: bold;
+    color: var(--primary);
+  }
+  .tip {
+    background: #f0fdf4;
+    border-left: 4px solid #22c55e;
+    padding: 12px 16px;
+    border-radius: 6px;
+    margin: 16px 0;
+  }
+  .warn {
+    background: #fffbeb;
+    border-left: 4px solid #f59e0b;
+    padding: 12px 16px;
+    border-radius: 6px;
+    margin: 16px 0;
+  }
+  img {
+    border-radius: 8px;
+  }
+</style>
 </head>
 <body>
 <div id="app"></div>
@@ -14,6 +58,13 @@ window.$docsify = {
   subMaxLevel: 3,
   search: {
     placeholder: "搜索文档"
+  },
+  markdown: {
+    renderer: {
+      link: function (href, title, text) {
+        return `<a href="${href}" title="${title || ''}">${text}</a>`
+      }
+    }
   }
 }
 </script>
