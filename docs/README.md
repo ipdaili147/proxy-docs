@@ -1,3 +1,5 @@
+# 如何在各类设备中配置VPN并设置代理IP
+
 <div class="nav-list">
   <a class="nav-item" href="#/README?id=sec1">
     <span class="nav-no">（一）</span>
