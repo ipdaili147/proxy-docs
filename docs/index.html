@@ -3,72 +3,211 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>配置操作文档</title>
-<link rel="stylesheet" href="//cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<title>如何在各类设备中配置 VPN 并设置代理 IP</title>
+<link rel="stylesheet" href="https://fastly.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
 <style>
-  :root {
-    --primary: #2563eb;
+  :root{
+    --brand:#2f6bff;
+    --brand-soft:#eef3ff;
+    --ink:#1b1f27;
+    --ink-2:#585f6b;
+    --line:#e8eaef;
+    --side-bg:#fafbfd;
   }
-  .card-wrap {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-    gap: 16px;
-    margin: 24px 0;
+
+  body{background:#fff;-webkit-font-smoothing:antialiased;}
+  .sidebar{
+    background:var(--side-bg) !important;
+    border-right:1px solid var(--line) !important;
+    width:290px !important;
+    padding:0 !important;
+    box-shadow:none !important;
   }
-  .card-item {
-    border: 1px solid #e5e7eb;
-    border-radius: 12px;
-    padding: 20px;
-    text-align: center;
-    transition: 0.2s;
+  .sidebar .sidebar-nav{padding:8px 12px 40px;}
+  .sidebar-toggle{background:var(--brand) !important;}
+
+  .side-brand{
+    display:flex;flex-direction:column;
+    padding:24px 22px 18px;
+    border-bottom:1px solid var(--line);
+    margin-bottom:10px;
   }
-  .card-item:hover {
-    border-color: var(--primary);
-    background: #eff6ff;
+  .side-title{font-size:19px;font-weight:700;color:var(--ink);letter-spacing:.5px;}
+  .side-sub{margin-top:4px;font-size:12px;color:#8b93a1;letter-spacing:2px;}
+
+  .sidebar .sidebar-nav ul{margin:0;padding:0;list-style:none;}
+  .sidebar .sidebar-nav ul ul{padding-left:16px;}
+  .sidebar ul li{margin:2px 0;}
+  .sidebar ul li a{
+    display:block;
+    padding:9px 12px !important;
+    border-radius:10px;
+    color:var(--ink-2) !important;
+    font-size:14px;
+    line-height:1.55;
+    text-decoration:none !important;
+    transition:all .18s ease;
   }
-  .card-item a {
-    font-size: 16px;
-    font-weight: bold;
-    color: var(--primary);
+  .sidebar .sidebar-nav > ul > li > a{
+    font-weight:700;font-size:15px;color:var(--ink) !important;margin-top:8px;
   }
-  .tip {
-    background: #f0fdf4;
-    border-left: 4px solid #22c55e;
-    padding: 12px 16px;
-    border-radius: 6px;
-    margin: 16px 0;
+  .sidebar .sidebar-nav ul ul li a{font-weight:500;}
+  .sidebar .sidebar-nav ul ul ul li a{font-size:13px;color:#6b7380 !important;}
+  .sidebar ul li a:hover{
+    background:#fff;color:var(--brand) !important;
+    box-shadow:0 1px 3px rgba(20,30,50,.07);
   }
-  .warn {
-    background: #fffbeb;
-    border-left: 4px solid #f59e0b;
-    padding: 12px 16px;
-    border-radius: 6px;
-    margin: 16px 0;
+  .sidebar ul li a.active{
+    background:var(--brand-soft) !important;
+    color:var(--brand) !important;
+    font-weight:600 !important;
+    border-left:3px solid var(--brand);
+    border-radius:6px 10px 10px 6px;
   }
-  img {
-    border-radius: 8px;
+
+  .content{left:290px;}
+  .markdown-section{
+    max-width:880px;padding:56px 48px 120px;
+    color:var(--ink);font-size:16px;line-height:1.9;
+  }
+
+  /* 顶部四个导航：一行一个竖排 */
+  .nav-list{
+    display:flex;flex-direction:column;gap:14px;margin:24px 0 36px;
+  }
+  .nav-item{
+    display:flex;align-items:center;gap:16px;
+    padding:18px 22px;border:1px solid var(--line);border-radius:16px;
+    background:#fff;text-decoration:none !important;
+    transition:all .2s ease;box-shadow:0 1px 2px rgba(20,30,50,.04);
+  }
+  .nav-item:hover{
+    transform:translateY(-2px);border-color:#cadcff;
+    box-shadow:0 14px 30px -16px rgba(47,107,255,.45);
+  }
+  .nav-no{
+    flex:none;width:38px;height:38px;border-radius:12px;
+    background:var(--brand-soft);color:var(--brand);
+    font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center;
+  }
+  .nav-text{display:flex;flex-direction:column;gap:2px;}
+  .nav-title{font-size:15.5px;font-weight:600;color:var(--ink);line-height:1.6;}
+
+  .lead{
+    margin:18px 0;padding:16px 18px;background:#f8f9fc;border-radius:12px;
+    color:var(--ink-2);font-size:15px;line-height:1.85;
+  }
+  .markdown-section a{color:var(--brand);text-decoration:none;word-break:break-all;}
+  .markdown-section a:hover{text-decoration:underline;}
+
+  .warn{
+    margin:20px 0;padding:14px 18px;background:#fff9ec;border:1px solid #ffe0a3;
+    border-left:4px solid #f5a623;border-radius:10px;
+    font-size:14.5px;color:#8a5a00;line-height:1.85;
+  }
+
+  .markdown-section h1{
+    font-size:24px !important;font-weight:700;margin:48px 0 10px !important;
+    padding:0 0 16px !important;border-bottom:1px solid var(--line) !important;line-height:1.5;
+  }
+  .markdown-section h1:not(:first-child)::before{
+    content:"";display:block;width:38px;height:4px;background:var(--brand);
+    border-radius:2px;margin-bottom:16px;
+  }
+  .markdown-section h2{
+    font-size:19px !important;font-weight:600;margin:34px 0 12px !important;
+    padding:0 0 0 12px !important;border-left:4px solid var(--brand);line-height:1.6;
+  }
+  .markdown-section h3{font-size:17px !important;font-weight:600;margin:26px 0 10px !important;color:#2c3340;}
+  .markdown-section h4{font-size:15.5px !important;font-weight:600;margin:22px 0 8px !important;color:#3a4250;}
+
+  .markdown-section blockquote{
+    margin:20px 0;padding:16px 20px;background:var(--brand-soft);
+    border-left:4px solid var(--brand);border-radius:0 12px 12px 0;
+    color:#31405c;font-size:14.5px;line-height:1.9;
+  }
+
+  .markdown-section ul,.markdown-section ol{margin:12px 0 18px;padding-left:26px;}
+  .markdown-section li{margin:6px 0;line-height:1.85;}
+  .markdown-section code:not([class]){
+    background:#f3f5fa;color:#d6336c;padding:2px 7px;border-radius:6px;font-size:13.5px;
+  }
+  .markdown-section table{
+    display:table;width:100%;border-collapse:collapse;margin:20px 0;font-size:14px;
+    border:1px solid var(--line);border-radius:12px;overflow:hidden;
+  }
+  .markdown-section thead th{background:#f6f8ff;color:var(--ink);font-weight:600;text-align:left;padding:12px 16px;border-bottom:1px solid var(--line);}
+  .markdown-section tbody td{padding:11px 16px;border-bottom:1px solid #f2f4f8;color:var(--ink-2);}
+  .markdown-section tbody tr:last-child td{border-bottom:none;}
+
+  .markdown-section img{
+    display:block;max-width:100%;margin:18px auto;border-radius:12px;
+    border:1px solid var(--line);box-shadow:0 8px 24px -14px rgba(20,30,50,.4);
+  }
+
+  .img-ph{
+    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;
+    min-height:150px;margin:18px auto;padding:24px 16px;
+    background:repeating-linear-gradient(45deg,#fafbfe,#fafbfe 10px,#f4f6fc 10px,#f4f6fc 20px);
+    border:1.5px dashed #c9d5ee;border-radius:12px;color:#93a1bd;font-size:13px;text-align:center;
+  }
+  .img-ph .ph-label{font-weight:600;color:#7c8bab;font-size:13.5px;}
+  .img-ph .ph-tip{font-size:12px;color:#a9b4c8;}
+
+  .markdown-section hr{border:none;height:1px;background:var(--line);margin:44px 0;}
+
+  @media screen and (max-width:768px){
+    .content{left:0;}
+    .markdown-section{padding:28px 20px 90px;font-size:15px;}
+    .nav-item{padding:16px 18px;}
   }
 </style>
 </head>
 <body>
-<div id="app"></div>
+
+<div id="app">正在加载文档…</div>
+
 <script>
-window.$docsify = {
-  loadSidebar: true,
-  subMaxLevel: 3,
-  search: {
-    placeholder: "搜索文档"
-  },
-  markdown: {
-    renderer: {
-      link: function (href, title, text) {
-        return `<a href="${href}" title="${title || ''}">${text}</a>`
-      }
+  window.$docsify = {
+    name: '',
+    loadSidebar: true,
+    subMaxLevel: 0,
+    maxLevel: 3,
+    auto2top: true,
+    relativePath: true,
+    search: {
+      placeholder: '搜索文档内容',
+      noData: '没有找到相关内容',
+      depth: 3
     }
   }
-}
 </script>
-<script src="//cdn.jsdelivr.net/npm/docsify@4/lib/docsify.min.js"></script>
-<script src="//cdn.jsdelivr.net/npm/docsify@4/lib/plugins/search.min.js"></script>
+<script src="https://fastly.jsdelivr.net/npm/docsify@4/lib/docsify.min.js"></script>
+<script src="https://fastly.jsdelivr.net/npm/docsify@4/lib/plugins/search.min.js"></script>
+<script>
+window.$docsify.plugins = (window.$docsify.plugins || []).concat(function (hook) {
+  function fallback(img) {
+    if (!img || img.dataset.phDone) return;
+    img.dataset.phDone = '1';
+    var box = document.createElement('div');
+    box.className = 'img-ph';
+    var label = document.createElement('span');
+    label.className = 'ph-label';
+    label.textContent = img.getAttribute('alt') || '图片占位';
+    var tip = document.createElement('span');
+    tip.className = 'ph-tip';
+    tip.textContent = '上传到 ' + (img.getAttribute('src') || '') + ' 后自动显示';
+    box.appendChild(label);
+    box.appendChild(tip);
+    if (img.parentNode) img.parentNode.replaceChild(box, img);
+  }
+  hook.doneEach(function () {
+    document.querySelectorAll('.markdown-section img').forEach(function (img) {
+      img.addEventListener('error', function () { fallback(img); });
+      if (img.complete && img.naturalWidth === 0) fallback(img);
+    });
+  });
+});
+</script>
 </body>
 </html>
