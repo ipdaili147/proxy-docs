@@ -1,25 +1,25 @@
 # 如何在各类设备中配置VPN并设置代理IP
 
 <div class="nav-list">
-  <a class="nav-item" href="#/README?id=sec1">
+  <a class="nav-item" href="#/README?id=top-sec1">
     <span class="nav-no">（一）</span>
     <span class="nav-text">
       <span class="nav-title">如何配置 VPN，在指纹浏览器上使用 Socks5 IP？</span>
     </span>
   </a>
-  <a class="nav-item" href="#/README?id=sec2">
+  <a class="nav-item" href="#/README?id=top-sec2">
     <span class="nav-no">（二）</span>
     <span class="nav-text">
       <span class="nav-title">如何配置 VPN，在 Windows 操作系统上，通过 v2rayN 实现双层代理？</span>
     </span>
   </a>
-  <a class="nav-item" href="#/README?id=sec3">
+  <a class="nav-item" href="#/README?id=top-sec3">
     <span class="nav-no">（三）</span>
     <span class="nav-text">
       <span class="nav-title">如何配置 VPN，在苹果 / iPad / Mac 上使用，通过小火箭，实现双层代理？</span>
     </span>
   </a>
-  <a class="nav-item" href="#/README?id=sec4">
+  <a class="nav-item" href="#/README?id=top-sec4">
     <span class="nav-no">（四）</span>
     <span class="nav-text">
       <span class="nav-title">如何配置 VPN，在安卓手机，通过 NekoBox 上实现双层代理？</span>
@@ -29,6 +29,7 @@
 
 ---
 
+<a id="top-sec1"></a>
 <a id="sec1"></a>
 
 # （一）如何配置VPN,在指纹浏览器上使用Socks5 IP？
@@ -83,6 +84,7 @@
 
 ---
 
+<a id="top-sec2"></a>
 <a id="sec2"></a>
 
 # （二）如何配置VPN，在Windows操作系统上，通过v2rayN实现双层代理？
@@ -195,6 +197,7 @@ v2下载地址：https://github.com/2dust/v2rayN/releases
 
 ---
 
+<a id="top-sec3"></a>
 <a id="sec3"></a>
 
 # （三）如何配置VPN，在苹果/iPad/Mac上使用，通过小火箭，实现双层代理？
@@ -253,6 +256,7 @@ v2下载地址：https://github.com/2dust/v2rayN/releases
 
 ---
 
+<a id="top-sec4"></a>
 <a id="sec4"></a>
 
 # （四）如何配置VPN，在安卓手机，通过NekoBox上实现双层代理？
