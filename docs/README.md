@@ -1,41 +1,31 @@
 # 如何在各类设备中配置VPN并设置代理IP
 
 <div class="nav-list">
-  <a class="nav-item" href="#top-sec1" onclick="scrollToId('top-sec1'); return false;">
+  <a class="nav-item" href="#/README?id=top-sec1">
     <span class="nav-no">（一）</span>
     <span class="nav-text">
       <span class="nav-title">如何配置 VPN，在指纹浏览器上使用 Socks5 IP？</span>
     </span>
   </a>
-  <a class="nav-item" href="#top-sec2" onclick="scrollToId('top-sec2'); return false;">
+  <a class="nav-item" href="#/README?id=top-sec2">
     <span class="nav-no">（二）</span>
     <span class="nav-text">
       <span class="nav-title">如何配置 VPN，在 Windows 操作系统上，通过 v2rayN 实现双层代理？</span>
     </span>
   </a>
-  <a class="nav-item" href="#top-sec3" onclick="scrollToId('top-sec3'); return false;">
+  <a class="nav-item" href="#/README?id=top-sec3">
     <span class="nav-no">（三）</span>
     <span class="nav-text">
       <span class="nav-title">如何配置 VPN，在苹果 / iPad / Mac 上使用，通过小火箭，实现双层代理？</span>
     </span>
   </a>
-  <a class="nav-item" href="#top-sec4" onclick="scrollToId('top-sec4'); return false;">
+  <a class="nav-item" href="#/README?id=top-sec4">
     <span class="nav-no">（四）</span>
     <span class="nav-text">
       <span class="nav-title">如何配置 VPN，在安卓手机，通过 NekoBox 上实现双层代理？</span>
     </span>
   </a>
 </div>
-
-<script>
-function scrollToId(id) {
-  const el = document.getElementById(id);
-  if (el) {
-    el.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    history.replaceState(null, null, '#' + id);
-  }
-}
-</script>
 
 ---
 
