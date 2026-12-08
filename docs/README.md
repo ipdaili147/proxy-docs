@@ -191,6 +191,8 @@ v2下载地址：https://github.com/2dust/v2rayN/releases
 
 ### 2.7.验证自己的ip是否是购买的ip
 
+建议ip查询网站：www.todetect.cn
+
 ![图2-6-4](./img/2-6-4.png)
 
 至此v2rayN的教程就结束了
