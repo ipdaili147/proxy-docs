@@ -209,5 +209,26 @@ window.$docsify.plugins = (window.$docsify.plugins || []).concat(function (hook)
   });
 });
 </script>
+<script>
+document.addEventListener('click', function (e) {
+  const a = e.target.closest('a[href^="#"]');
+  if (!a) return;
+  const hash = a.getAttribute('href');
+  const target = document.querySelector(hash);
+  if (target) {
+    e.preventDefault();
+    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    history.replaceState(null, null, hash);
+  }
+});
+
+window.addEventListener('load', () => {
+  const hash = location.hash;
+  if (hash) {
+    const el = document.querySelector(hash);
+    el && el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+});
+</script>  
 </body>
 </html>
