@@ -249,7 +249,7 @@ v2下载地址：https://github.com/2dust/v2rayN/releases
 
 ![图3-8](./img/3-8.png)
 
-注：小火箭连通性测试显示超时，是因为小火箭连通性检测是以ping来判断延迟的，市面上售卖的代理ip部分是禁ping的，所以可以打开 “https://www.todetect.cn” 检测代理ip的连通性、IP位置是否发生变化
+注：小火箭连通性测试显示超时，是因为小火箭连通性检测是以ping来判断延迟的，市面上售卖的代理ip部分是禁ping的，所以可以打开 “ https://www.todetect.cn/ip/ ” 检测代理ip的连通性、IP位置是否发生变化
 
 ---
 
